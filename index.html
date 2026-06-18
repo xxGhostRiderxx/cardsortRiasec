@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Values + RIASEC Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>🌟 Career Values + RIASEC Explorer</h1>
+    <p>
+      Click cards to set importance:
+      <span class="legend important-text">⭐ Important</span>,
+      <span class="legend neutral-text">⚪ Neutral</span>,
+      <span class="legend notimportant-text">❌ Not Important</span>
+    </p>
+  </header>
+
+  <!-- CARD SORT -->
+  <div id="card-container"></div>
+
+  <!-- RIASEC INPUT -->
+  <div class="riasec-box">
+
+    <h2>🧠 Optional RIASEC Score Input</h2>
+    <p>Enter 0–10 (if you already have results)</p>
+
+    <div class="riasec-grid">
+      <input id="R" placeholder="R">
+      <input id="I" placeholder="I">
+      <input id="A" placeholder="A">
+      <input id="S" placeholder="S">
+      <input id="E" placeholder="E">
+      <input id="C" placeholder="C">
+    </div>
+
+  </div>
+
+  <!-- BUTTON -->
+  <div class="button-row">
+    <button onclick="generateResults()">✨ Generate My Career Profile</button>
+  </div>
+
+  <!-- OUTPUT -->
+  <div id="results"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

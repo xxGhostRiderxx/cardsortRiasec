@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  color: #312e81;
+}
+
+.legend {
+  font-weight: bold;
+}
+
+.important-text { color: #16a34a; }
+.neutral-text { color: #ca8a04; }
+.notimportant-text { color: #dc2626; }
+
+/* CARDS */
+#card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  padding: 16px;
+  border-radius: 14px;
+  cursor: pointer;
+  text-align: center;
+  font-weight: bold;
+  transition: 0.2s ease;
+  user-select: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.important {
+  background: #dcfce7;
+  border: 3px solid #22c55e;
+}
+
+.neutral {
+  background: #fef9c3;
+  border: 3px solid #eab308;
+}
+
+.not-important {
+  background: #fee2e2;
+  border: 3px solid #ef4444;
+}
+
+/* RIASEC BOX */
+.riasec-box {
+  margin-top: 25px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.riasec-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+
+.riasec-grid input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* BUTTON */
+.button-row {
+  text-align: center;
+  margin-top: 30px;
+}
+
+button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+/* RESULTS */
+#results {
+  margin-top: 30px;
+}
+
+.result-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.green { background: #dcfce7; }
+.yellow { background: #fef9c3; }
+.red { background: #fee2e2; }
+
+.insight {
+  margin-top: 20px;
+  background: #eef2ff;
+  padding: 15px;
+  border-radius: 10px;
+}
